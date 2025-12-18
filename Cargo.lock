@@ -474,7 +474,7 @@ checksum = "9756e068191bf4f6b6a36dd131687f1f802cd2e3fce8b1ec4dbd5a5f5dfbafe1"
 dependencies = [
  "faer",
  "nalgebra",
- "ndarray",
+ "ndarray 0.16.1",
  "num-complex",
 ]
 
@@ -1002,6 +1002,23 @@ dependencies = [
 ]
 
 [[package]]
+name = "ndarray"
+version = "0.17.1"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "0c7c9125e8f6f10c9da3aad044cc918cf8784fa34de857b1aa68038eb05a50a9"
+dependencies = [
+ "approx",
+ "matrixmultiply",
+ "num-complex",
+ "num-integer",
+ "num-traits",
+ "portable-atomic",
+ "portable-atomic-util",
+ "rawpointer",
+ "rayon",
+]
+
+[[package]]
 name = "ndarray-einsum"
 version = "0.8.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -1009,7 +1026,7 @@ checksum = "f4b2d52dfff9b24d072b6080eab1587cbd54ae24da7b8370072c3a84db221e05"
 dependencies = [
  "hashbrown 0.15.5",
  "lazy_static",
- "ndarray",
+ "ndarray 0.16.1",
  "num-traits",
  "regex",
 ]
@@ -1103,7 +1120,7 @@ checksum = "9b2dba356160b54f5371b550575b78130a54718b4c6e46b3f33a6da74a27e78b"
 dependencies = [
  "libc",
  "nalgebra",
- "ndarray",
+ "ndarray 0.16.1",
  "num-complex",
  "num-integer",
  "num-traits",
@@ -1440,7 +1457,7 @@ dependencies = [
  "hashbrown 0.15.5",
  "itertools 0.14.0",
  "nalgebra",
- "ndarray",
+ "ndarray 0.17.1",
  "num-bigint",
  "num-complex",
  "numpy",
@@ -1465,7 +1482,7 @@ dependencies = [
  "hashbrown 0.15.5",
  "indexmap",
  "nalgebra",
- "ndarray",
+ "ndarray 0.17.1",
  "num-complex",
  "pyo3",
  "qiskit-circuit",
@@ -1489,7 +1506,7 @@ dependencies = [
  "indexmap",
  "itertools 0.14.0",
  "nalgebra",
- "ndarray",
+ "ndarray 0.17.1",
  "nom",
  "nom-unicode",
  "num-complex",
@@ -1554,7 +1571,7 @@ dependencies = [
  "indexmap",
  "itertools 0.14.0",
  "nalgebra",
- "ndarray",
+ "ndarray 0.17.1",
  "ndarray-einsum",
  "num-complex",
  "num-traits",
@@ -1583,7 +1600,7 @@ dependencies = [
  "indexmap",
  "itertools 0.14.0",
  "nalgebra",
- "ndarray",
+ "ndarray 0.17.1",
  "num-complex",
  "num-traits",
  "numpy",
@@ -1615,7 +1632,7 @@ dependencies = [
  "indexmap",
  "itertools 0.14.0",
  "nalgebra",
- "ndarray",
+ "ndarray 0.17.1",
  "num-complex",
  "numpy",
  "pyo3",
@@ -1918,7 +1935,7 @@ dependencies = [
  "fixedbitset 0.5.7",
  "hashbrown 0.15.5",
  "indexmap",
- "ndarray",
+ "ndarray 0.16.1",
  "num-traits",
  "petgraph 0.7.1",
  "priority-queue",
